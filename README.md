@@ -1,30 +1,23 @@
-# Getting Started with Create React App
+My Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Welcome to my personal portfolio project! This application is built using React for the frontend and Node.js for the backend. It serves as a showcase of my work, skills, and projects.
 
-## Available Scripts
+🔗 Visit my portfolio: www.my.braveseedeth.com
 
-In the project directory, you can run:
+🚀 About
 
-### `npm start`
+This is a full-stack web application that highlights my experience, projects, and technical skills. It is designed to be modern, responsive, and easy to navigate — built using industry-standard technologies like React and Node.js.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+📦 Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Modern UI built with React
 
-### `npm test`
+Backend API powered by Node.js and Express
 
-Launches the test runner in the interactive watch mode.\
+Responsive Design for desktops, tablets, and mobiles
 
+Project Gallery with live links and descriptions
 
-### `npm run build`
+Contact Form for direct communication
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-
+Deployed live for public access
